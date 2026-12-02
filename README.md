@@ -1,5 +1,12 @@
-# achievement-farmRepo khusus farming GitHub achievementsYOLO run - merged without review
+# achievement-farm
+Repo khusus farming GitHub achievements
+YOLO run - merged without review
 
 Pull Shark run #2
-
 Pair Extraordinaire run - co-authored with tamayotech
+
+Pair Bronze run 1 - co-authored with tamayotech
+
+
+
+
